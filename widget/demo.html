@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Bot Standalone Demo · Abdelalim Toum</title>
+  <style>
+    :root {
+      --bg: #090c10;
+      --surface: #101520;
+      --card: #161c2b;
+      --accent: #2f6bff;
+      --text: #f0f3fa;
+      --muted: #8b95a8;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 0;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(16, 21, 32, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    header .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+      color: #fff;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.9rem;
+      transition: color 0.15s;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    section {
+      padding: 60px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 80px;
+      transition: background-color 0.4s ease;
+    }
+    section:last-of-type {
+      border-bottom: none;
+    }
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 40%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: #ffffff;
+    }
+    p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(47, 107, 255, 0.15);
+      color: var(--accent);
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">Abdelalim Toum · AI Engineer</div>
+    <nav>
+      <a href="#hero">Intro</a>
+      <a href="#manifesto">About</a>
+      <a href="#work">Projects</a>
+      <a href="#career">Career</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- Hero Section -->
+    <section id="hero">
+      <h1>Full Stack & AI Engineer</h1>
+      <p>Turning research-grade AI and agentic workflows into production systems with measurable ROI. Currently engineering AI automation for Radio Access Networks at Ericsson.</p>
+    </section>
+
+    <!-- Manifesto / About Section -->
+    <section id="manifesto">
+      <h2>About Abdelalim</h2>
+      <p>State Engineer in Computer Science, specializing in Artificial Intelligence and Data Science at ESTIN Béjaïa (2022–2027). Passionate about low-latency inference, retrieval-augmented generation (RAG), and resilient software architectures.</p>
+    </section>
+
+    <!-- Work / Projects Section -->
+    <section id="work">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>DZ Tabib</h3>
+          <p>Digital healthcare appointment platform connecting patients with specialized clinics and automated scheduling.</p>
+          <span class="badge">FastAPI · PostgreSQL · React</span>
+        </div>
+        <div class="card">
+          <h3>ESTIN Student Portal</h3>
+          <p>Campus academic management system serving faculty and student registration with secure role-based access.</p>
+          <span class="badge">Django · Docker · Redis</span>
+        </div>
+        <div class="card">
+          <h3>AgroGold</h3>
+          <p>Machine learning platform predicting crop yields and soil health, awarded 3rd place in national hackathons.</p>
+          <span class="badge">XGBoost · Scikit-learn · Python</span>
+        </div>
+        <div class="card">
+          <h3>n8n RAG Automation</h3>
+          <p>Automated pipeline for academic paper ingestion, hybrid semantic search, and summary distribution.</p>
+          <span class="badge">n8n · Haystack · Webhooks</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career / Experience Section -->
+    <section id="career">
+      <h2>Experience & Career</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Ericsson</h3>
+          <p><strong>AI Engineering Intern · RAN Integration Automation</strong></p>
+          <p>Building AI systems to automate installation checks, diagnostic verification, and configuration support for telecom RAN teams.</p>
+          <span class="badge">2026 – Present</span>
+        </div>
+        <div class="card">
+          <h3>Doctome</h3>
+          <p><strong>AI Engineering Intern</strong></p>
+          <p>Developed clinic management workflows, automated patient intake, and internal knowledge query systems.</p>
+          <span class="badge">2026</span>
+        </div>
+        <div class="card">
+          <h3>CRBT Constantine</h3>
+          <p><strong>Research Internship</strong></p>
+          <p>Biotechnological data analysis, algorithmic research, and computing pipelines.</p>
+          <span class="badge">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack / Skills Section -->
+    <section id="stack">
+      <h2>Skills & Tech Stack</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Backend & APIs</h3>
+          <p>Python, FastAPI, Django, Django REST Framework, Node.js, PostgreSQL, MySQL, Redis, Webhooks, OAuth2.</p>
+        </div>
+        <div class="card">
+          <h3>Applied AI & ML</h3>
+          <p>PyTorch, Haystack, Hugging Face Transformers, Scikit-learn, XGBoost, RAG Pipelines, Prompt Engineering.</p>
+        </div>
+        <div class="card">
+          <h3>DevOps & Automation</h3>
+          <p>Docker, Docker Compose, GitHub Actions, n8n, Make, Linux Administration, Git, Weights & Biases.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Abdelalim</h2>
+      <p>Interested in collaborating on AI engineering, backend systems, or RAG architecture? Reach out directly:</p>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:a_toum@estin.dz" style="color: var(--accent);">a_toum@estin.dz</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/toumabdelalim" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">linkedin.com/in/toumabdelalim</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/HAROUNTOUM" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">github.com/HAROUNTOUM</a></p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Abdelalim Toum. Powered by Haystack 2.x BM25 & Render Free Tier.</p>
+  </footer>
+
+  <!-- EMBEDDABLE CV BOT WIDGET -->
+  <script src="./chat-widget.js"
+          data-api="http://localhost:10000"
+          data-lang="en"
+          defer></script>
+
+</body>
+</html>

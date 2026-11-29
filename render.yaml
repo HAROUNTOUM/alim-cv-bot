@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: alim-cv-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: ALLOWED_ORIGINS
+        value: "https://harountoum.github.io,http://localhost:3000,http://localhost:3001"
+      - key: LLM_BASE_URL
+        value: "https://openrouter.ai/api/v1"
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: "deepseek/deepseek-chat:free"
+      - key: LLM_FALLBACK_MODELS
+        value: "meta-llama/llama-3.3-70b-instruct:free,google/gemini-2.0-flash-exp:free"
+      - key: LLM_TIMEOUT_SECONDS
+        value: "15"
+      - key: LLM_MAX_TOKENS
+        value: "350"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "10"
+      - key: DAILY_CAP
+        value: "200"
+      - key: MIN_RETRIEVAL_SCORE
+        value: "0.35"

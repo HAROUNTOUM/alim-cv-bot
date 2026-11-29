@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "id": "about",
+      "anchor": "#hero",
+      "labels": {
+        "en": "About Me",
+        "fr": "À propos",
+        "ar": "نبذة عني"
+      }
+    },
+    {
+      "id": "experience",
+      "anchor": "#career",
+      "labels": {
+        "en": "Experience",
+        "fr": "Expérience",
+        "ar": "الخبرة المهنية"
+      }
+    },
+    {
+      "id": "projects",
+      "anchor": "#work",
+      "labels": {
+        "en": "Projects",
+        "fr": "Projets",
+        "ar": "المشاريع"
+      }
+    },
+    {
+      "id": "skills",
+      "anchor": "#stack",
+      "labels": {
+        "en": "Skills & Stack",
+        "fr": "Compétences & Stack",
+        "ar": "المهارات والتقنيات"
+      }
+    },
+    {
+      "id": "education",
+      "anchor": "#career",
+      "labels": {
+        "en": "Education",
+        "fr": "Formation",
+        "ar": "التعليم والشهادات"
+      }
+    },
+    {
+      "id": "contact",
+      "anchor": "#contact",
+      "labels": {
+        "en": "Contact",
+        "fr": "Contact",
+        "ar": "اتصل بي"
+      }
+    }
+  ]
+}

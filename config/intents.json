@@ -1,0 +1,328 @@
+{
+  "intents": [
+    {
+      "section_id": "contact",
+      "keywords": {
+        "en": [
+          "contact",
+          "email",
+          "reach",
+          "hire",
+          "hiring",
+          "message",
+          "collaborate",
+          "talk",
+          "linkedin",
+          "github",
+          "interview",
+          "get in touch",
+          "reach out",
+          "remote role",
+          "remote backend",
+          "remote work",
+          "upwork",
+          "fiverr",
+          "mostaql",
+          "khamsat",
+          "freelance profile",
+          "freelance platform"
+        ],
+        "fr": [
+          "contact",
+          "contacter",
+          "joindre",
+          "email",
+          "mail",
+          "courriel",
+          "recruter",
+          "recrutement",
+          "collaborer",
+          "message",
+          "entretien",
+          "upwork",
+          "fiverr",
+          "mostaql",
+          "khamsat",
+          "profil freelance",
+          "coordonnees",
+          "missions en freelance",
+          "missions",
+          "teletravail"
+        ],
+        "ar": [
+          "اتصال",
+          "تواصل",
+          "اتصل",
+          "راسل",
+          "مراسلة",
+          "بريد",
+          "ايميل",
+          "توظيف",
+          "عمل معك",
+          "تعاون",
+          "لينكد ان",
+          "جيت هاب",
+          "العمل عن بعد",
+          "عن بعد",
+          "عرض عمل",
+          "ابوورك",
+          "اب وورك",
+          "ابورك",
+          "فايفير",
+          "فايفر",
+          "مستقل",
+          "خمسات",
+          "عمل حر",
+          "فريلانس"
+        ]
+      }
+    },
+    {
+      "section_id": "projects",
+      "keywords": {
+        "en": [
+          "project",
+          "projects",
+          "portfolio",
+          "dztabib",
+          "dz tabib",
+          "agrogold",
+          "soai",
+          "school of ai",
+          "n8n workflow",
+          "estin platform",
+          "hackathon",
+          "hackathons",
+          "tech workshops",
+          "workshops",
+          "student events",
+          "organizing"
+        ],
+        "fr": [
+          "projet",
+          "projets",
+          "portfolio",
+          "realisation",
+          "realisations",
+          "dztabib",
+          "dz tabib",
+          "agrogold",
+          "hackathon",
+          "ateliers",
+          "workshops"
+        ],
+        "ar": [
+          "مشروع",
+          "مشاريع",
+          "اعمال",
+          "انجازات",
+          "طبيب",
+          "تطبيق",
+          "نماذج",
+          "بورتفوليو",
+          "هاكاثون",
+          "اغروجولد",
+          "تنظيم الورشات",
+          "قيادة المجتمعات",
+          "مجتمع الذكاء",
+          "ورشات"
+        ]
+      }
+    },
+    {
+      "section_id": "skills",
+      "keywords": {
+        "en": [
+          "skill",
+          "skills",
+          "stack",
+          "technology",
+          "technologies",
+          "python",
+          "fastapi",
+          "django",
+          "docker",
+          "haystack",
+          "rag",
+          "tools",
+          "frameworks",
+          "sql",
+          "postgresql"
+        ],
+        "fr": [
+          "competence",
+          "competences",
+          "stack",
+          "technologie",
+          "technologies",
+          "outils",
+          "langages",
+          "python",
+          "fastapi",
+          "django",
+          "docker",
+          "haystack"
+        ],
+        "ar": [
+          "مهارة",
+          "مهارات",
+          "تقنيات",
+          "تقنية",
+          "لغات",
+          "ادوات",
+          "بايثون",
+          "فاسكت ابي",
+          "فريمورك",
+          "تكنولوجيا"
+        ]
+      }
+    },
+    {
+      "section_id": "experience",
+      "keywords": {
+        "en": [
+          "experience",
+          "work",
+          "career",
+          "ericsson",
+          "doctome",
+          "crbt",
+          "lms",
+          "job",
+          "intern",
+          "internship",
+          "history",
+          "role",
+          "company",
+          "companies",
+          "telecommunication",
+          "telecommunications"
+        ],
+        "fr": [
+          "experience",
+          "experiences",
+          "carriere",
+          "parcours",
+          "poste",
+          "stage",
+          "stages",
+          "ericsson",
+          "doctome",
+          "crbt",
+          "lms",
+          "entreprise",
+          "travail",
+          "telecom",
+          "telecommunications"
+        ],
+        "ar": [
+          "خبرة",
+          "خبرات",
+          "مسار",
+          "وظيفة",
+          "وظائف",
+          "عمل",
+          "تدريب",
+          "اريكسون",
+          "دوكتوم",
+          "مؤسسة",
+          "شركات",
+          "اتصالات",
+          "lms",
+          "منصة التعليم"
+        ]
+      }
+    },
+    {
+      "section_id": "education",
+      "keywords": {
+        "en": [
+          "education",
+          "degree",
+          "university",
+          "school",
+          "estin",
+          "certification",
+          "certifications",
+          "graduate",
+          "graduation",
+          "studies",
+          "academic",
+          "diploma",
+          "nvidia",
+          "datacamp"
+        ],
+        "fr": [
+          "formation",
+          "formations",
+          "diplome",
+          "diplomes",
+          "etudes",
+          "universite",
+          "ecole",
+          "estin",
+          "certification",
+          "certifications",
+          "academique"
+        ],
+        "ar": [
+          "تعليم",
+          "دراسة",
+          "شهادة",
+          "شهادات",
+          "جامعة",
+          "مدرسة",
+          "تكوين",
+          "استين",
+          "مؤهلات",
+          "دبلوم",
+          "تخرج"
+        ]
+      }
+    },
+    {
+      "section_id": "about",
+      "keywords": {
+        "en": [
+          "who are you",
+          "who is",
+          "about",
+          "bio",
+          "biography",
+          "overview",
+          "profile",
+          "summary",
+          "introduce",
+          "introduction",
+          "hello",
+          "hi",
+          "hey"
+        ],
+        "fr": [
+          "qui est",
+          "qui es-tu",
+          "qui etes-vous",
+          "a propos",
+          "presentation",
+          "bio",
+          "biographie",
+          "profil",
+          "bonjour",
+          "salut"
+        ],
+        "ar": [
+          "من انت",
+          "من هو",
+          "من تكون",
+          "نبذة",
+          "تعريف",
+          "السيرة",
+          "ملخص",
+          "مرحبا",
+          "اهلا",
+          "سلام"
+        ]
+      }
+    }
+  ]
+}

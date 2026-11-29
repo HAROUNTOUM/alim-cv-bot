@@ -1,0 +1,1 @@
+"""CV Bot Application Package."""
