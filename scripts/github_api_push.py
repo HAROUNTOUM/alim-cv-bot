@@ -181,5 +181,5 @@ if __name__ == "__main__":
             local_dir=portfolio_dir,
             repo_name="HAROUNTOUM/portfolio",
             commit_message="feat: initial commit for Abdelalim Toum portfolio (Vercel ready)",
-            ignore_prefixes={"cv-bot", ".patch-backup", ".claude"}
+            ignore_prefixes={"cv-bot", ".patch-backup", ".claude", "server.py", "haystack_pipeline.py"}
         )

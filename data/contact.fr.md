@@ -11,7 +11,7 @@ Keywords: email, LinkedIn, GitHub, Upwork, Fiverr, Mostaql, Khamsat, contacter, 
 Pour contacter Abdelalim Toum au sujet d'opportunités professionnelles, de missions d'ingénierie ou de projets collaboratifs, vous pouvez lui écrire directement par courriel à a_toum@estin.dz ou via WhatsApp au +213 669 59 70 69.
 
 Retrouvez-le également sur ses réseaux professionnels et plateformes de freelance :
-- **LinkedIn :** [linkedin.com/in/toumabdelalim](https://www.linkedin.com/in/toumabdelalim)
+- **LinkedIn :** [linkedin.com/in/toum-abdelalim-301726252/](https://www.linkedin.com/in/toum-abdelalim-301726252/)
 - **GitHub :** [github.com/HAROUNTOUM](https://github.com/HAROUNTOUM)
 - **Upwork :** [upwork.com/freelancers/~01b452ac795dfd30ea](https://www.upwork.com/freelancers/~01b452ac795dfd30ea)
 - **Fiverr :** [fiverr.com/abdelalim_toum](https://www.fiverr.com/abdelalim_toum)

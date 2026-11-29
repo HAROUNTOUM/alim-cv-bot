@@ -23,10 +23,13 @@ MARKDOWN_LINK_PATTERN = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 ALLOWED_URLS = {
     "https://linkedin.com/in/toumabdelalim",
     "https://www.linkedin.com/in/toumabdelalim",
+    "https://linkedin.com/in/toum-abdelalim-301726252/",
+    "https://www.linkedin.com/in/toum-abdelalim-301726252/",
     "https://github.com/HAROUNTOUM",
     "mailto:a_toum@estin.dz",
     "github.com/HAROUNTOUM",
     "linkedin.com/in/toumabdelalim",
+    "linkedin.com/in/toum-abdelalim-301726252",
     "github.com/HAROUNTOUM/dztabib",
     "github.com/HAROUNTOUM/estin.dz",
     "github.com/HAROUNTOUM/agro_tech",
